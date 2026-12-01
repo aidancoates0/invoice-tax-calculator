@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Invoice Tax Calculator</title>
+<style>
+body{font-family:Arial;background:#fff7ed;padding:25px}
+main{max-width:450px;margin:auto;background:white;padding:25px;border-radius:12px}
+input,button{width:100%;padding:12px;margin:8px 0;box-sizing:border-box}
+button{background:#c2410c;color:white;border:0;cursor:pointer}
+#result{background:#ffedd5;padding:15px;border-radius:8px}
+</style>
+</head>
+<body>
+<main>
+<h1>Invoice Tax Calculator</h1>
+<label>Item Name</label>
+<input id="name" placeholder="Product name">
+<label>Quantity</label>
+<input id="quantity" type="number" min="1" placeholder="Quantity">
+<label>Unit Price</label>
+<input id="price" type="number" min="0" step="any" placeholder="Price">
+<label>Tax Rate (%)</label>
+<input id="tax" type="number" min="0" max="100" value="5">
+<button id="calculate">Calculate Invoice</button>
+<div id="result">Invoice details will appear here.</div>
+</main>
+<script>
+const name=document.getElementById("name");
+const quantity=document.getElementById("quantity");
+const price=document.getElementById("price");
+const tax=document.getElementById("tax");
+const result=document.getElementById("result");
+
+document.getElementById("calculate").onclick=()=>{
+const q=Number(quantity.value);
+const p=Number(price.value);
+const t=Number(tax.value);
+if(!name.value.trim()||quantity.value===""||price.value===""||tax.value===""||
+!Number.isInteger(q)||q<1||
+!Number.isFinite(p)||p<0||
+!Number.isFinite(t)||t<0||t>100){
+result.textContent="Please enter valid invoice details.";
+return;
+}
+const subtotal=q*p;
+const taxAmount=subtotal*t/100;
+const total=subtotal+taxAmount;
+result.textContent=
+"Item: "+name.value.trim()+
+" | Subtotal: "+subtotal.toFixed(2)+
+" | Tax: "+taxAmount.toFixed(2)+
+" | Grand Total: "+total.toFixed(2);
+};
+</script>
+</main>
+</body>
+</html>
