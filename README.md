@@ -10,3 +10,5 @@ A simple tool for calculating invoice taxes.
 
 ## Purpose
 To help users calculate invoice totals.
+## Usage
+Enter the invoice amount and tax rate to calculate the final amount.
