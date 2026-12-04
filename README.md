@@ -12,3 +12,5 @@ A simple tool for calculating invoice taxes.
 To help users calculate invoice totals.
 ## Usage
 Enter the invoice amount and tax rate to calculate the final amount.
+## Example
+Add 10% tax to a $200 invoice.
