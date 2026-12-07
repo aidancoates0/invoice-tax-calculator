@@ -19,3 +19,5 @@ Simplify invoice tax and total amount calculations.
 ## Key Benefits
 - Convenient tax calculations
 - Clear invoice totals
+## Future Improvements
+- Add support for multiple tax rates.
