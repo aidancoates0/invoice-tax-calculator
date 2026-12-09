@@ -21,3 +21,5 @@ Simplify invoice tax and total amount calculations.
 - Clear invoice totals
 ## Future Improvements
 - Add support for multiple tax rates.
+## Usage Tips
+Confirm the applicable tax rate before calculating.
