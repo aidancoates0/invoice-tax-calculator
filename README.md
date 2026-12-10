@@ -23,3 +23,5 @@ Simplify invoice tax and total amount calculations.
 - Add support for multiple tax rates.
 ## Usage Tips
 Confirm the applicable tax rate before calculating.
+## Testing Checklist
+- [ ] Verify invoice totals with different tax rates.
